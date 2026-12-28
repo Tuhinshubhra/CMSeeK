@@ -121,7 +121,8 @@ def scan(content):
                 'zen-cart.com||zen cart:-zencart',
                 'hugo:-hugo',
                 'squarespace:-squarespace',
-                'siquando pro||siquando:-siquando'
+                'siquando pro||siquando:-siquando',                 
+                'slims:-slims'
     ]
 
     for detection_key in generator_tag_detection_keys:
