@@ -122,7 +122,7 @@ def check(page_source_code, site): ## Check if no generator meta tag available
         'window.Comandia = JSON.parse||<script src="https://cdn.mycomandia.com/static/shop/common/js/functions.js"></script>:-cmdia',
         '/bundles/elcodimetric/js/tracker.js:-elcd',
         'de_epages.remotesearch.ui.suggest||require([[\'de_epages\':-epgs',
-        'href="https://www.fortune3.com/en/siterate/rate.css":-for3',
+		'href="https://www.fortune3.com/en/siterate/rate.css":-for3',
         '<body class="gridlock shifter">::::<div class="shifter-page">:-btree',
         'list-unstyled::::editable-zone:-pmoc',
         '<!-- Demandware Analytics code||<!-- Demandware Apple Pay -->:-sfcc',
@@ -141,7 +141,8 @@ def check(page_source_code, site): ## Check if no generator meta tag available
         'Built using HUGO:-hugo',
         'This is Squarespace||End of Squarespace Headers:-squarespace',
         'Developed by Inware AG - www.inware.ch:-freshpage',
-        '<meta name="sf:page-type"::::<script type="application/json" id="sf-skeletons">::::<script type="module" src="/_sf/runtime.:-shopfast'
+        '<meta name="sf:page-type"::::<script type="application/json" id="sf-skeletons">::::<script type="module" src="/_sf/runtime.:-shopfast', 		
+			'OpenSID ::::siteman:-opensid'
         ]
 
         for detection_key in page_source_detection_keys:
