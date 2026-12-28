@@ -1254,3 +1254,17 @@ shopfast = {
     'vd':'0',
     'deeps':'0'
 }
+
+opensid = {
+    'name':'OpenSID',
+    'url':'https://opendesa.id/',
+    'vd':'0',
+    'deeps':'0'
+}
+
+slims = {
+    'name':'SLiMS',
+    'url':'https://slims.web.id/',
+    'vd':'0',
+    'deeps':'0'
+}
